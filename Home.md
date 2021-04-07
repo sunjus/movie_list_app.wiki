@@ -19,3 +19,4 @@
    * yarn add react-icons 
    * [style icons](https://github.com/styled-icons/styled-icons)
    * header complete
+   * [styled-components + Storybook + TypeScript로 React 컴포넌트 관리하기](https://prev.github.io/posts/styled-components-and-storybook-on-react/)
