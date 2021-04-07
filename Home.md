@@ -17,4 +17,5 @@ Welcome to the movie_list_app wiki!
 ## Installation 7.APL
    
    -yarn add react-icons
+   -[style icons](https://github.com/styled-icons/styled-icons)
    -header complete
