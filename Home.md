@@ -10,3 +10,11 @@ Welcome to the movie_list_app wiki!
 
    -[styled-components](https://styled-components.com/docs/basics#installation)
    -[typescript](https://create-react-app.dev/docs/adding-typescript)
+
+## 6.APL
+   -hearder left button
+
+## Installation 7.APL
+   
+   -yarn add react-icons
+   -header complete
