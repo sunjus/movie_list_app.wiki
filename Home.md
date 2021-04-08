@@ -11,6 +11,8 @@
    * [styled-components](https://styled-components.com/docs/basics#installation)
    * [typescript](https://create-react-app.dev/docs/adding-typescript)
 
+## Deploy at [Netlify](https://app.netlify.com/sites/movie-wonderful/deploys/606e49bec7c4d600a0fa03b4) 5.APL
+
 ## 6.APL
    -hearder left button
 
